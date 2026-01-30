@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Agentic Hub",
+  "description": "A sophisticated agentic workflow platform leveraging Gemini 3's reasoning capabilities, tool usage, and real-time search grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

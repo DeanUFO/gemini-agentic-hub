@@ -1,0 +1,17 @@
+
+# 依賴目錄
+node_modules
+dist
+dist-ssr
+*.local
+
+# 環境變數
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 系統檔案
+.DS_Store
+thumbs.db
